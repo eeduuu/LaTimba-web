@@ -6,6 +6,8 @@ Publicación de la web compilada de La Timba: cartas, casino, juegos de mesa y p
 
 El multijugador utiliza un Cloudflare Worker independiente. Este repositorio no contiene claves ni credenciales.
 
+© Eduard Pampalona Viladot. Todos los derechos reservados.
+
 ---
 
 ## Autor
